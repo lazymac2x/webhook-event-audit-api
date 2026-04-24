@@ -1,0 +1,6 @@
+name: webhook-event-audit-api
+description: "모든 인바운드 웹훅을 자동으로 기록하고 검색 가능한 아카이브에 저장. 손실된 이벤트 복구 및 재전송 가능."
+version: 1
+runtime: typescript
+entry: src/index.js
+mcpPath: /mcp
